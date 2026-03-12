@@ -8,7 +8,7 @@ import sys
 import time
 
 # Add parent dir
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 # Wait for DB
 time.sleep(2)

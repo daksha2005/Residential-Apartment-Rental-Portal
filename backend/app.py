@@ -15,7 +15,7 @@ def create_app():
 
     # Configuration
     app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get(
-        'DATABASE_URL', 'postgresql://rental_user:Dakshu@2005@localhost:5432/rental_portal'
+        'DATABASE_URL', 'postgresql://rental_user:Dakshu%402005@localhost:5432/rental_portal'
     )
     app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
     app.config['JWT_SECRET_KEY'] = os.environ.get('JWT_SECRET_KEY', 'my-app-is-beautifull-and-cute')

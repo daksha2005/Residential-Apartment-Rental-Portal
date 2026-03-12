@@ -27,7 +27,7 @@ services:
     container_name: rental_backend
     restart: unless-stopped
     environment:
-      DATABASE_URL: postgresql://rental_user:Dakshu@2005@db:5432/rental_portal
+      DATABASE_URL: postgresql://rental_user:Dakshu%402005@db:5432/rental_portal
       JWT_SECRET_KEY: my-app-is-beautifull-and-cute
       FLASK_ENV: development
       FLASK_DEBUG: "1"

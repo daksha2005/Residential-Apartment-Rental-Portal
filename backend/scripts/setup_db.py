@@ -70,8 +70,9 @@ try:
     conn = psycopg2.connect(**rental_params)
     cursor = conn.cursor()
     
-    # Read and execute init.sql
-    with open('init.sql', 'r') as f:
+    # Read and execute init.sql from parent directory
+    init_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'init.sql')
+    with open(init_path, 'r') as f:
         init_sql = f.read()
     
     cursor.execute(init_sql)

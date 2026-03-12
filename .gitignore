@@ -11,6 +11,7 @@ instance/
 .pytest_cache/
 .coverage
 htmlcov/
+*.log
 
 # Node.js
 node_modules/
@@ -30,6 +31,7 @@ yarn-error.log*
 
 # Docker
 .docker/
+docker-compose.override.yml
 
 # OS Files
 .DS_Store
@@ -37,4 +39,5 @@ Thumbs.db
 
 # Project Specific
 FRONTEND_ANALYSIS.md
-{frontend/
+temp/
+backup/
